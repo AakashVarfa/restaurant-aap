@@ -1,0 +1,12 @@
+### Send Reservation
+POST http://localhost:4000/api/v1/reservation/send
+Content-Type: application/json
+
+{
+  "firstName": "Aakash",
+  "lastName": "Varfa",
+  "email": "aakash@example.com",
+  "phone": "01234567890",
+  "date": "2025-07-10",
+  "time": "19:00"
+}
